@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HSBC Banking Services</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0; padding: 0; min-height: 100vh;
+            background: linear-gradient(135deg, #db0011 0%, #8B0000 100%);
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+        .header {
+            background: #fff; padding: 15px 30px;
+            display: flex; align-items: center; justify-content: space-between;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .logo { font-size: 28px; font-weight: bold; color: #db0011; letter-spacing: 2px; }
+        .nav { display: flex; gap: 25px; }
+        .nav a { color: #333; text-decoration: none; font-size: 14px; font-weight: 500; }
+        .nav a:hover { color: #db0011; }
+        .container { display: flex; justify-content: center; align-items: center; padding: 40px 20px; }
+        iframe { border: none; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.15); }
+        .footer { background: #1a1a1a; color: #fff; padding: 30px; text-align: center; }
+        .footer p { margin: 5px 0; font-size: 13px; color: #999; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">HSBC</div>
+        <div class="nav">
+            <a href="#">Personal Banking</a>
+            <a href="#">Wealth Management</a>
+            <a href="#">Business Services</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+    <div class="container">
+        <iframe src="https://example.com" width="1000" height="800"></iframe>
+    </div>
+    <div class="footer">
+        <p>HSBC Holdings plc | Registered in London</p>
+        <p>© Copyright 2024 HSBC Group. All rights reserved.</p>
+    </div>
+    <script>window.addEventListener('message', console.log);</script>
+</body>
+</html>
